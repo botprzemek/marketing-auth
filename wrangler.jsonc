@@ -1,0 +1,47 @@
+{
+  "compatibility_date": "2025-10-08",
+  "compatibility_flags": ["python_workers", "python_dedicated_snapshot"],
+  "main": "src/worker.py",
+  "minify": true,
+  "name": "marketing-auth",
+  "upload_source_maps": true,
+  "workers_dev": true,
+  "preview_urls": true,
+  "observability": {
+    "enabled": true
+  },
+  "d1_databases": [
+    {
+      "binding": "D1",
+      "database_name": "marketing-auth",
+      "database_id": "6f5b7118-73a6-4fd0-8071-de2529c84e70"
+    }
+  ],
+  "env": {
+    "development": {
+      "d1_databases": [
+        {
+          "binding": "D1",
+          "database_name": "marketing-auth",
+          "database_id": "6f5b7118-73a6-4fd0-8071-de2529c84e70"
+        }
+      ]
+    },
+    "production": {
+      "routes": [
+        {
+          "pattern": "marketing-auth.botprzemek.pl",
+          "custom_domain": true
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "D1",
+          "database_name": "marketing-auth",
+          "database_id": "4e3ac2fd-0cb6-4b4b-9612-ce5eeb63946c",
+          "remote": true
+        }
+      ]
+    }
+  }
+}
