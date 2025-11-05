@@ -11,10 +11,7 @@ app = FastAPI()
 @app.get("/")
 async def root():
     query = """
-    SELECT quote, author
-    FROM qtable
-    ORDER BY RANDOM()
-    LIMIT 1;
+    SELECT * FROM users;
     """
 
     results = await self.env.D1.prepare(query).all()
