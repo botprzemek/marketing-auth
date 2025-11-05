@@ -10,21 +10,17 @@ app = FastAPI()
 
 @app.get("/")
 async def root():
-    message = "This is an example of FastAPI with Jinja2 - go to /hi/<name> to see a template rendered"
-    return {"message": message}
+    query = """
+    SELECT quote, author
+    FROM qtable
+    ORDER BY RANDOM()
+    LIMIT 1;
+    """
 
+    results = await self.env.D1.prepare(query).all()
+    data = results.results
 
-@app.get("/hi/{name}")
-async def say_hi(name: str):
-    message = template.render(name=name)
-    return {"message": message}
-
-
-@app.get("/env")
-async def env(req: Request):
-    env = req.scope["env"]
-    message = f"Here is an example of getting an environment variable: {env.MESSAGE}"
-    return {"message": message}
+    return {data}
 
 
 class Default(WorkerEntrypoint):

@@ -17,6 +17,12 @@
       "database_id": "6f5b7118-73a6-4fd0-8071-de2529c84e70"
     }
   ],
+  "kv_namespaces": [
+    {
+      "binding": "RBAC",
+      "id": "f3b1e2d3-5c4a-4e2b-9f7d-123456789abc"
+    }
+  ],
   "env": {
     "development": {
       "d1_databases": [
@@ -24,6 +30,12 @@
           "binding": "D1",
           "database_name": "marketing-auth",
           "database_id": "6f5b7118-73a6-4fd0-8071-de2529c84e70"
+        }
+      ],
+      "kv_namespaces": [
+        {
+          "binding": "RBAC",
+          "id": "f3b1e2d3-5c4a-4e2b-9f7d-123456789abc"
         }
       ]
     },
@@ -39,6 +51,13 @@
           "binding": "D1",
           "database_name": "marketing-auth",
           "database_id": "4e3ac2fd-0cb6-4b4b-9612-ce5eeb63946c",
+          "remote": true
+        }
+      ],
+      "kv_namespaces": [
+        {
+          "binding": "RBAC",
+          "id": "f3b1e2d3-5c4a-4e2b-9f7d-123456789abc",
           "remote": true
         }
       ]
