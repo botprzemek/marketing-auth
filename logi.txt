@@ -1,0 +1,156 @@
+
+--- 2025-11-17T11:34:55.894Z debug
+🪵  Writing logs to "C:\Users\jbuna\AppData\Roaming\xdg.config\.wrangler\logs\wrangler-2025-11-17_11-34-55_708.log"
+---
+
+--- 2025-11-17T11:34:55.894Z debug
+Metrics dispatcher: Posting data {"deviceId":"cc01a291-fa22-42de-b328-1d02e3475a1f","event":"wrangler command started","timestamp":1763379295894,"properties":{"amplitude_session_id":1763379295892,"amplitude_event_id":0,"wranglerVersion":"4.47.0","osPlatform":"Windows","osVersion":"Windows 11 Home","nodeVersion":22,"isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler dev","args":{}}}
+---
+
+--- 2025-11-17T11:34:55.904Z debug
+.env file not found at "C:\Users\jbuna\Desktop\Programming\marketing-auth\.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-11-17T11:34:55.904Z debug
+.env file not found at "C:\Users\jbuna\Desktop\Programming\marketing-auth\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-11-17T11:34:55.929Z log
+
+ ⛅️ wrangler 4.47.0
+───────────────────
+---
+
+--- 2025-11-17T11:34:55.946Z debug
+setting config
+---
+
+--- 2025-11-17T11:34:55.946Z debug
+Updating config... undefined undefined
+---
+
+--- 2025-11-17T11:34:55.955Z debug
+local dev variables file not found at ".dev.vars". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-11-17T11:34:55.955Z debug
+.env file not found at "C:\Users\jbuna\Desktop\Programming\marketing-auth\.env". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-11-17T11:34:55.955Z debug
+.env file not found at "C:\Users\jbuna\Desktop\Programming\marketing-auth\.env.local". Continuing... For more details, refer to https://developers.cloudflare.com/workers/wrangler/system-environment-variables/
+---
+
+--- 2025-11-17T11:34:55.956Z log
+Your Worker has access to the following bindings:
+---
+
+--- 2025-11-17T11:34:55.956Z log
+Binding                                              Resource          Mode
+---
+
+--- 2025-11-17T11:34:55.956Z log
+env.RBAC (f3b1e2d3-5c4a-4e2b-9f7d-123456789abc)      KV Namespace      local
+---
+
+--- 2025-11-17T11:34:55.957Z log
+env.D1 (marketing-auth)                              D1 Database       local
+---
+
+--- 2025-11-17T11:34:55.957Z log
+
+---
+
+--- 2025-11-17T11:34:55.992Z debug
+Python entrypoint detected, but no python_modules directory found.
+---
+
+--- 2025-11-17T11:34:55.992Z info
+Attaching additional modules:
+---
+
+--- 2025-11-17T11:34:55.999Z log
+┌───────────────────┬────────────────────┬──────────┐
+│ Name              │ Type               │ Size     │
+├───────────────────┼────────────────────┼──────────┤
+│ jinja2            │ python-requirement │          │
+├───────────────────┼────────────────────┼──────────┤
+│ fastapi           │ python-requirement │          │
+├───────────────────┼────────────────────┼──────────┤
+│ markupsafe        │ python-requirement │          │
+├───────────────────┼────────────────────┼──────────┤
+│ webtypy           │ python-requirement │          │
+├───────────────────┼────────────────────┼──────────┤
+│ Total (4 modules) │                    │ 0.00 KiB │
+└───────────────────┴────────────────────┴──────────┘
+---
+
+--- 2025-11-17T11:34:56.001Z debug
+RemoteRuntimeController teardown beginning...
+---
+
+--- 2025-11-17T11:34:56.002Z debug
+RemoteRuntimeController teardown complete
+---
+
+--- 2025-11-17T11:34:56.007Z log
+⎔ Starting local server...
+---
+
+--- 2025-11-17T11:34:56.135Z debug
+[InspectorProxyWorker] handleProxyControllerIncomingMessage {"type":"reloadStart"}
+---
+
+--- 2025-11-17T11:34:56.548Z log
+*** std::terminate() called with no exception
+---
+
+--- 2025-11-17T11:34:56.550Z debug
+Error in LocalRuntimeController: Error reloading local server
+ MiniflareCoreError [ERR_RUNTIME_FAILURE]: The Workers runtime failed to start. There is likely additional logging output above.
+    at #assembleAndUpdateConfig (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:62141:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Mutex.runWith (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:38880:48)
+    at async #waitForReady (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:62228:5)
+    at async #onBundleComplete (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\wrangler-dist\cli.js:272781:33)
+    at async Mutex.runWith (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:38880:48) {
+  code: 'ERR_RUNTIME_FAILURE',
+  cause: undefined
+}
+---
+
+--- 2025-11-17T11:34:56.550Z debug
+=> Error contextual data: undefined
+---
+
+--- 2025-11-17T11:34:56.551Z log
+
+---
+
+--- 2025-11-17T11:34:56.608Z error
+X [ERROR] The Workers runtime failed to start. There is likely additional logging output above.
+
+
+---
+
+--- 2025-11-17T11:34:56.608Z debug
+MiniflareCoreError [ERR_RUNTIME_FAILURE]: The Workers runtime failed to start. There is likely additional logging output above.
+    at #assembleAndUpdateConfig (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:62141:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+    at async Mutex.runWith (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:38880:48)
+    at async #waitForReady (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:62228:5)
+    at async #onBundleComplete (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\wrangler-dist\cli.js:272781:33)
+    at async Mutex.runWith (C:\Users\jbuna\AppData\Roaming\npm\node_modules\wrangler\node_modules\miniflare\dist\src\index.js:38880:48)
+---
+
+--- 2025-11-17T11:34:56.608Z log
+If you think this is a bug then please create an issue at https://github.com/cloudflare/workers-sdk/issues/new/choose
+---
+
+--- 2025-11-17T11:35:15.048Z debug
+Sentry: Reporting disabled - would have sent MiniflareCoreError [ERR_RUNTIME_FAILURE]: The Workers runtime failed to start. There is likely additional logging output above..
+---
+
+--- 2025-11-17T11:35:15.051Z debug
+Metrics dispatcher: Posting data {"deviceId":"cc01a291-fa22-42de-b328-1d02e3475a1f","event":"wrangler command errored","timestamp":1763379315051,"properties":{"amplitude_session_id":1763379295892,"amplitude_event_id":1,"wranglerVersion":"4.47.0","osPlatform":"Windows","osVersion":"Windows 11 Home","nodeVersion":22,"isFirstUsage":false,"configFileType":"jsonc","isCI":false,"isPagesCI":false,"isWorkersCI":false,"isInteractive":true,"hasAssets":false,"argsUsed":[],"argsCombination":"","command":"wrangler dev","args":{},"durationMs":19189,"durationSeconds":19.189,"durationMinutes":0.3198166666666667}}
+---

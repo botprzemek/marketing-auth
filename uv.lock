@@ -61,33 +61,6 @@ wheels = [
 ]
 
 [[package]]
-name = "fastapi-worker"
-version = "0.1.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "fastapi" },
-    { name = "jinja2" },
-    { name = "markupsafe" },
-    { name = "webtypy" },
-]
-
-[package.dev-dependencies]
-dev = [
-    { name = "workers-py" },
-]
-
-[package.metadata]
-requires-dist = [
-    { name = "fastapi" },
-    { name = "jinja2" },
-    { name = "markupsafe" },
-    { name = "webtypy", specifier = ">=0.1.7" },
-]
-
-[package.metadata.requires-dev]
-dev = [{ name = "workers-py" }]
-
-[[package]]
 name = "idna"
 version = "3.10"
 source = { registry = "https://pypi.org/simple" }
@@ -119,6 +92,33 @@ sdist = { url = "https://files.pythonhosted.org/packages/5b/f5/4ec618ed16cc4f8fb
 wheels = [
     { url = "https://files.pythonhosted.org/packages/94/54/e7d793b573f298e1c9013b8c4dade17d481164aa517d1d7148619c2cedbf/markdown_it_py-4.0.0-py3-none-any.whl", hash = "sha256:87327c59b172c5011896038353a81343b6754500a08cd7a4973bb48c6d578147", size = 87321, upload-time = "2025-08-11T12:57:51.923Z" },
 ]
+
+[[package]]
+name = "marketing-auth"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "fastapi" },
+    { name = "jinja2" },
+    { name = "markupsafe" },
+    { name = "webtypy" },
+]
+
+[package.dev-dependencies]
+dev = [
+    { name = "workers-py" },
+]
+
+[package.metadata]
+requires-dist = [
+    { name = "fastapi" },
+    { name = "jinja2" },
+    { name = "markupsafe" },
+    { name = "webtypy", specifier = ">=0.1.7" },
+]
+
+[package.metadata.requires-dev]
+dev = [{ name = "workers-py" }]
 
 [[package]]
 name = "markupsafe"
